@@ -6,7 +6,8 @@ import { useEffect, useState } from "react";
 type VerificationState =
   | { status: "checking" }
   | { status: "verified"; userId: string }
-  | { status: "failed" };
+  | { status: "api-failed" }
+  | { status: "database-failed" };
 
 export function AuthProof({ mode }: { mode: "sign-in" | "sign-up" }) {
   const { isLoaded, isSignedIn, getToken } = useAuth();
@@ -21,6 +22,7 @@ export function AuthProof({ mode }: { mode: "sign-in" | "sign-up" }) {
     let cancelled = false;
 
     async function verifySession() {
+      let currentCheck: "api" | "database" = "api";
       setVerification({ status: "checking" });
       try {
         const token = await getToken();
@@ -31,20 +33,29 @@ export function AuthProof({ mode }: { mode: "sign-in" | "sign-up" }) {
           cache: "no-store",
         });
 
-        if (!response.ok) throw new Error("Session verification failed");
+        if (!response.ok) {
+          if (!cancelled) setVerification({ status: "api-failed" });
+          return;
+        }
         const result: { userId: string } = await response.json();
 
+        currentCheck = "database";
         const databaseResponse = await fetch("/api/db/health", {
           headers: { Authorization: `Bearer ${token}` },
           cache: "no-store",
         });
-        if (!databaseResponse.ok) throw new Error("Database connection failed");
+        if (!databaseResponse.ok) {
+          if (!cancelled) setVerification({ status: "database-failed" });
+          return;
+        }
 
         if (!cancelled) {
           setVerification({ status: "verified", userId: result.userId });
         }
       } catch {
-        if (!cancelled) setVerification({ status: "failed" });
+        if (!cancelled) {
+          setVerification({ status: currentCheck === "api" ? "api-failed" : "database-failed" });
+        }
       }
     }
 
@@ -89,9 +100,14 @@ export function AuthProof({ mode }: { mode: "sign-in" | "sign-up" }) {
           <span>Clerk user: {verification.userId}</span>
         </div>
       )}
-      {verification.status === "failed" && (
+      {verification.status === "api-failed" && (
         <p className="auth-notice" role="alert">
-          Sign-in succeeded, but the protected API or Neon database check failed. Check the Pages Function settings.
+          Google sign-in worked, but the Pages Function could not verify the Clerk session. Check the Clerk Pages Function settings.
+        </p>
+      )}
+      {verification.status === "database-failed" && (
+        <p className="auth-notice" role="alert">
+          Clerk session verified, but the Neon database check failed. Check the DATABASE_URL secret in Cloudflare Pages settings.
         </p>
       )}
       <button className="auth-signout" type="button" onClick={() => void signOut()}>
