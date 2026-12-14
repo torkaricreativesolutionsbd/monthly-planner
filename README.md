@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Monthly Planner — Project Blueprint
 
-## Getting Started
+A personal finance web app for tracking **Income, Expenses, Liabilities, Investments and Returns**, inspired by the feature patterns observed in the supplied Ay Bay Android APK, but implemented as an independent web application.
 
-First, run the development server:
+## Read these documents in order
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+1. [`docs/01-product-spec.md`](docs/01-product-spec.md) — what the app does and what is deliberately out of scope.
+2. [`docs/02-app-structure.md`](docs/02-app-structure.md) — pages, navigation and modules.
+3. [`docs/03-technical-architecture.md`](docs/03-technical-architecture.md) — stack and how the services connect.
+4. [`docs/04-code-structure.md`](docs/04-code-structure.md) — exact folder and file responsibilities.
+5. [`docs/05-user-flows.md`](docs/05-user-flows.md) — step-by-step user journeys.
+6. [`docs/06-data-model.md`](docs/06-data-model.md) — database entities and relationships.
+7. [`docs/07-security-and-privacy.md`](docs/07-security-and-privacy.md) — login, app PIN, data isolation and secrets.
+8. [`docs/08-build-rules-and-ai-instructions.md`](docs/08-build-rules-and-ai-instructions.md) — strict rules for AI-assisted, copy-paste development.
+9. [`docs/09-ay-bay-reference-analysis.md`](docs/09-ay-bay-reference-analysis.md) — what could and could not be learned from the supplied APK.
+10. [`docs/10-free-tier-and-deployment-checklist.md`](docs/10-free-tier-and-deployment-checklist.md) — deployment plan and free-tier caveats.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Product principle
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Build a small, reliable, secure personal finance app first. Do not add features just because they sound impressive. Every feature must have a user story, a data model, validation, tests and a clear place in the UI.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Selected architecture
 
-## Learn More
+- Frontend: Next.js App Router + TypeScript, static export
+- Backend: root-level Cloudflare Pages Functions; no runtime Next.js server APIs
+- Hosting: Cloudflare Pages, build `npm run build`, output `out`
+- Source control: GitHub
+- Database: Neon PostgreSQL
+- ORM: Drizzle ORM
+- Authentication: Clerk, Google sign-in enabled
+- Email: Resend, subject to verified no-cost sender configuration
+- File storage: Cloudflare R2 only if no-card activation is possible
+- Validation: Zod
+- Forms: native React first; add a form library only if needed
+- UI: Tailwind CSS + a small accessible component system
+- Charts: existing simple chart first; Recharts only when required
+- PDF: server-generated PDF or a print-to-PDF fallback, chosen after deployment compatibility is tested
 
-To learn more about Next.js, take a look at the following resources:
+## First milestone
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Current status: local static sample dashboard built; visual checks confirmed by user. Next: private GitHub repository and Cloudflare Pages sample-only deployment, then Clerk and Neon integration, then secure PIN, then finance modules. No real financial data until security gates pass. See docs/10-free-tier-and-deployment-checklist.md.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The repository docs supersede the original extracted blueprint for architecture and implementation. All services must remain free and card-free. See docs/08-build-rules-and-ai-instructions.md for review, design and delivery rules.
