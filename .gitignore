@@ -42,3 +42,10 @@ next-env.d.ts
 
 # Cloudflare local development state
 .wrangler/
+
+# Cloudflare local secrets
+.dev.vars*
+!.dev.vars.example
+
+# Safe environment templates
+!.env.example
