@@ -2,7 +2,6 @@ import { createClerkClient } from "@clerk/backend";
 
 interface Env {
   CLERK_SECRET_KEY?: string;
-  NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY?: string;
   CLERK_AUTHORIZED_PARTIES?: string;
 }
 
@@ -29,14 +28,13 @@ export async function onRequestGet({ request, env }: PagesContext): Promise<Resp
     .map((party) => party.trim())
     .filter(Boolean);
 
-  if (!env.CLERK_SECRET_KEY || !env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY || !authorizedParties?.length) {
+  if (!env.CLERK_SECRET_KEY || !authorizedParties?.length) {
     return json({ error: "Authentication is not configured" }, 503);
   }
 
   try {
     const clerk = createClerkClient({
       secretKey: env.CLERK_SECRET_KEY,
-      publishableKey: env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY,
     });
     const state = await clerk.authenticateRequest(request, { authorizedParties });
 

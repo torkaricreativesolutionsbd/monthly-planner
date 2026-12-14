@@ -1,3 +1,2 @@
 CLERK_SECRET_KEY=
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
 CLERK_AUTHORIZED_PARTIES=http://localhost:3000,https://monthly-planner-6s7.pages.dev
