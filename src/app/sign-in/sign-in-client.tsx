@@ -33,6 +33,13 @@ export function AuthProof({ mode }: { mode: "sign-in" | "sign-up" }) {
 
         if (!response.ok) throw new Error("Session verification failed");
         const result: { userId: string } = await response.json();
+
+        const databaseResponse = await fetch("/api/db/health", {
+          headers: { Authorization: `Bearer ${token}` },
+          cache: "no-store",
+        });
+        if (!databaseResponse.ok) throw new Error("Database connection failed");
+
         if (!cancelled) {
           setVerification({ status: "verified", userId: result.userId });
         }
@@ -78,13 +85,13 @@ export function AuthProof({ mode }: { mode: "sign-in" | "sign-up" }) {
       )}
       {verification.status === "verified" && (
         <div className="auth-success">
-          <strong>Google sign-in and API verification succeeded.</strong>
+          <strong>Google sign-in, protected API, and database connection succeeded.</strong>
           <span>Clerk user: {verification.userId}</span>
         </div>
       )}
       {verification.status === "failed" && (
         <p className="auth-notice" role="alert">
-          Sign-in succeeded, but the protected API could not verify the session. Check the Pages Function settings.
+          Sign-in succeeded, but the protected API or Neon database check failed. Check the Pages Function settings.
         </p>
       )}
       <button className="auth-signout" type="button" onClick={() => void signOut()}>

@@ -1,0 +1,5404 @@
+{
+  "type": "base",
+  "version": "10",
+  "dialect": "postgres",
+  "id": "d626b8b6-1a9e-4bc9-8639-d72f62afe028",
+  "prevIds": [
+    "00000000-0000-0000-0000-000000000000"
+  ],
+  "footprints": [
+    {
+      "statementType": "create_enum",
+      "statementTarget": [
+        "enum",
+        "public",
+        "category_kind"
+      ],
+      "writes": [
+        "s|enum|public.category_kind",
+        "n|enum|public.category_kind",
+        "e|enum|public.category_kind",
+        "n|type|public.category_kind"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_enum",
+      "statementTarget": [
+        "enum",
+        "public",
+        "investment_asset_type"
+      ],
+      "writes": [
+        "s|enum|public.investment_asset_type",
+        "n|enum|public.investment_asset_type",
+        "e|enum|public.investment_asset_type",
+        "n|type|public.investment_asset_type"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_enum",
+      "statementTarget": [
+        "enum",
+        "public",
+        "investment_movement_kind"
+      ],
+      "writes": [
+        "s|enum|public.investment_movement_kind",
+        "n|enum|public.investment_movement_kind",
+        "e|enum|public.investment_movement_kind",
+        "n|type|public.investment_movement_kind"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_enum",
+      "statementTarget": [
+        "enum",
+        "public",
+        "investment_return_kind"
+      ],
+      "writes": [
+        "s|enum|public.investment_return_kind",
+        "n|enum|public.investment_return_kind",
+        "e|enum|public.investment_return_kind",
+        "n|type|public.investment_return_kind"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_enum",
+      "statementTarget": [
+        "enum",
+        "public",
+        "ledger_direction"
+      ],
+      "writes": [
+        "s|enum|public.ledger_direction",
+        "n|enum|public.ledger_direction",
+        "e|enum|public.ledger_direction",
+        "n|type|public.ledger_direction"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_enum",
+      "statementTarget": [
+        "enum",
+        "public",
+        "liability_kind"
+      ],
+      "writes": [
+        "s|enum|public.liability_kind",
+        "n|enum|public.liability_kind",
+        "e|enum|public.liability_kind",
+        "n|type|public.liability_kind"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_enum",
+      "statementTarget": [
+        "enum",
+        "public",
+        "liability_status"
+      ],
+      "writes": [
+        "s|enum|public.liability_status",
+        "n|enum|public.liability_status",
+        "e|enum|public.liability_status",
+        "n|type|public.liability_status"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_enum",
+      "statementTarget": [
+        "enum",
+        "public",
+        "reminder_delivery_channel"
+      ],
+      "writes": [
+        "s|enum|public.reminder_delivery_channel",
+        "n|enum|public.reminder_delivery_channel",
+        "e|enum|public.reminder_delivery_channel",
+        "n|type|public.reminder_delivery_channel"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_enum",
+      "statementTarget": [
+        "enum",
+        "public",
+        "reminder_delivery_status"
+      ],
+      "writes": [
+        "s|enum|public.reminder_delivery_status",
+        "n|enum|public.reminder_delivery_status",
+        "e|enum|public.reminder_delivery_status",
+        "n|type|public.reminder_delivery_status"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_enum",
+      "statementTarget": [
+        "enum",
+        "public",
+        "reminder_status"
+      ],
+      "writes": [
+        "s|enum|public.reminder_status",
+        "n|enum|public.reminder_status",
+        "e|enum|public.reminder_status",
+        "n|type|public.reminder_status"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_enum",
+      "statementTarget": [
+        "enum",
+        "public",
+        "transaction_kind"
+      ],
+      "writes": [
+        "s|enum|public.transaction_kind",
+        "n|enum|public.transaction_kind",
+        "e|enum|public.transaction_kind",
+        "n|type|public.transaction_kind"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_enum",
+      "statementTarget": [
+        "enum",
+        "public",
+        "transaction_status"
+      ],
+      "writes": [
+        "s|enum|public.transaction_status",
+        "n|enum|public.transaction_status",
+        "e|enum|public.transaction_status",
+        "n|type|public.transaction_status"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_enum",
+      "statementTarget": [
+        "enum",
+        "public",
+        "wallet_kind"
+      ],
+      "writes": [
+        "s|enum|public.wallet_kind",
+        "n|enum|public.wallet_kind",
+        "e|enum|public.wallet_kind",
+        "n|type|public.wallet_kind"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "attachments"
+      ],
+      "writes": [
+        "s|tbl|public.attachments",
+        "n|tbl|public.attachments",
+        "e|tbl|public.attachments",
+        "n|rel|public.attachments",
+        "n|type|public.attachments",
+        "n|rel|public.attachments_pkey",
+        "n|rel|public.attachments_object_key_uidx"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "categories"
+      ],
+      "writes": [
+        "s|tbl|public.categories",
+        "n|tbl|public.categories",
+        "e|tbl|public.categories",
+        "n|rel|public.categories",
+        "n|type|public.categories",
+        "n|rel|public.categories_pkey"
+      ],
+      "reads": [
+        "n|sch|public",
+        "n|enum|public.category_kind"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "investment_movements"
+      ],
+      "writes": [
+        "s|tbl|public.investment_movements",
+        "n|tbl|public.investment_movements",
+        "e|tbl|public.investment_movements",
+        "n|rel|public.investment_movements",
+        "n|type|public.investment_movements",
+        "n|rel|public.investment_movements_pkey"
+      ],
+      "reads": [
+        "n|sch|public",
+        "n|enum|public.investment_movement_kind"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "investment_returns"
+      ],
+      "writes": [
+        "s|tbl|public.investment_returns",
+        "n|tbl|public.investment_returns",
+        "e|tbl|public.investment_returns",
+        "n|rel|public.investment_returns",
+        "n|type|public.investment_returns",
+        "n|rel|public.investment_returns_pkey"
+      ],
+      "reads": [
+        "n|sch|public",
+        "n|enum|public.investment_return_kind"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "investment_valuations"
+      ],
+      "writes": [
+        "s|tbl|public.investment_valuations",
+        "n|tbl|public.investment_valuations",
+        "e|tbl|public.investment_valuations",
+        "n|rel|public.investment_valuations",
+        "n|type|public.investment_valuations",
+        "n|rel|public.investment_valuations_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "investments"
+      ],
+      "writes": [
+        "s|tbl|public.investments",
+        "n|tbl|public.investments",
+        "e|tbl|public.investments",
+        "n|rel|public.investments",
+        "n|type|public.investments",
+        "n|rel|public.investments_pkey"
+      ],
+      "reads": [
+        "n|sch|public",
+        "n|enum|public.investment_asset_type"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "liabilities"
+      ],
+      "writes": [
+        "s|tbl|public.liabilities",
+        "n|tbl|public.liabilities",
+        "e|tbl|public.liabilities",
+        "n|rel|public.liabilities",
+        "n|type|public.liabilities",
+        "n|rel|public.liabilities_pkey"
+      ],
+      "reads": [
+        "n|sch|public",
+        "n|enum|public.liability_kind",
+        "n|enum|public.liability_status"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "liability_payments"
+      ],
+      "writes": [
+        "s|tbl|public.liability_payments",
+        "n|tbl|public.liability_payments",
+        "e|tbl|public.liability_payments",
+        "n|rel|public.liability_payments",
+        "n|type|public.liability_payments",
+        "n|rel|public.liability_payments_pkey",
+        "n|rel|public.liability_payments_owner_idempotency_uidx"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "notes"
+      ],
+      "writes": [
+        "s|tbl|public.notes",
+        "n|tbl|public.notes",
+        "e|tbl|public.notes",
+        "n|rel|public.notes",
+        "n|type|public.notes",
+        "n|rel|public.notes_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "reminder_deliveries"
+      ],
+      "writes": [
+        "s|tbl|public.reminder_deliveries",
+        "n|tbl|public.reminder_deliveries",
+        "e|tbl|public.reminder_deliveries",
+        "n|rel|public.reminder_deliveries",
+        "n|type|public.reminder_deliveries",
+        "n|rel|public.reminder_deliveries_pkey",
+        "n|rel|public.reminder_deliveries_occurrence_channel_uidx"
+      ],
+      "reads": [
+        "n|sch|public",
+        "n|enum|public.reminder_delivery_channel",
+        "n|enum|public.reminder_delivery_status"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "reminders"
+      ],
+      "writes": [
+        "s|tbl|public.reminders",
+        "n|tbl|public.reminders",
+        "e|tbl|public.reminders",
+        "n|rel|public.reminders",
+        "n|type|public.reminders",
+        "n|rel|public.reminders_pkey"
+      ],
+      "reads": [
+        "n|sch|public",
+        "n|enum|public.reminder_status"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "transactions"
+      ],
+      "writes": [
+        "s|tbl|public.transactions",
+        "n|tbl|public.transactions",
+        "e|tbl|public.transactions",
+        "n|rel|public.transactions",
+        "n|type|public.transactions",
+        "n|rel|public.transactions_pkey"
+      ],
+      "reads": [
+        "n|sch|public",
+        "n|enum|public.transaction_kind",
+        "n|enum|public.transaction_status"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "user_profiles"
+      ],
+      "writes": [
+        "s|tbl|public.user_profiles",
+        "n|tbl|public.user_profiles",
+        "e|tbl|public.user_profiles",
+        "n|rel|public.user_profiles",
+        "n|type|public.user_profiles",
+        "n|rel|public.user_profiles_pkey",
+        "n|rel|public.user_profiles_clerk_user_id_key"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "user_security"
+      ],
+      "writes": [
+        "s|tbl|public.user_security",
+        "n|tbl|public.user_security",
+        "e|tbl|public.user_security",
+        "n|rel|public.user_security",
+        "n|type|public.user_security",
+        "n|rel|public.user_security_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "wallet_ledger_entries"
+      ],
+      "writes": [
+        "s|tbl|public.wallet_ledger_entries",
+        "n|tbl|public.wallet_ledger_entries",
+        "e|tbl|public.wallet_ledger_entries",
+        "n|rel|public.wallet_ledger_entries",
+        "n|type|public.wallet_ledger_entries",
+        "n|rel|public.wallet_ledger_entries_pkey"
+      ],
+      "reads": [
+        "n|sch|public",
+        "n|enum|public.ledger_direction"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "wallets"
+      ],
+      "writes": [
+        "s|tbl|public.wallets",
+        "n|tbl|public.wallets",
+        "e|tbl|public.wallets",
+        "n|rel|public.wallets",
+        "n|type|public.wallets",
+        "n|rel|public.wallets_pkey"
+      ],
+      "reads": [
+        "n|sch|public",
+        "n|enum|public.wallet_kind"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "attachments",
+        "attachments_owner_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.attachments_owner_id_idx",
+        "n|idx|public.attachments_owner_id_idx",
+        "e|idx|public.attachments_owner_id_idx",
+        "n|rel|public.attachments_owner_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.attachments",
+        "n|sch|public",
+        "n|col|public.attachments.owner_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "categories",
+        "categories_owner_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.categories_owner_id_idx",
+        "n|idx|public.categories_owner_id_idx",
+        "e|idx|public.categories_owner_id_idx",
+        "n|rel|public.categories_owner_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.categories",
+        "n|sch|public",
+        "n|col|public.categories.owner_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "categories",
+        "categories_owner_name_kind_uidx"
+      ],
+      "writes": [
+        "s|idx|public.categories_owner_name_kind_uidx",
+        "n|idx|public.categories_owner_name_kind_uidx",
+        "e|idx|public.categories_owner_name_kind_uidx",
+        "n|rel|public.categories_owner_name_kind_uidx"
+      ],
+      "reads": [
+        "n|tbl|public.categories",
+        "n|sch|public",
+        "n|col|public.categories.owner_id",
+        "n|col|public.categories.name",
+        "n|col|public.categories.kind"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "investment_movements",
+        "investment_movements_owner_investment_time_idx"
+      ],
+      "writes": [
+        "s|idx|public.investment_movements_owner_investment_time_idx",
+        "n|idx|public.investment_movements_owner_investment_time_idx",
+        "e|idx|public.investment_movements_owner_investment_time_idx",
+        "n|rel|public.investment_movements_owner_investment_time_idx"
+      ],
+      "reads": [
+        "n|tbl|public.investment_movements",
+        "n|sch|public",
+        "n|col|public.investment_movements.owner_id",
+        "n|col|public.investment_movements.investment_id",
+        "n|col|public.investment_movements.occurred_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "investment_returns",
+        "investment_returns_owner_investment_time_idx"
+      ],
+      "writes": [
+        "s|idx|public.investment_returns_owner_investment_time_idx",
+        "n|idx|public.investment_returns_owner_investment_time_idx",
+        "e|idx|public.investment_returns_owner_investment_time_idx",
+        "n|rel|public.investment_returns_owner_investment_time_idx"
+      ],
+      "reads": [
+        "n|tbl|public.investment_returns",
+        "n|sch|public",
+        "n|col|public.investment_returns.owner_id",
+        "n|col|public.investment_returns.investment_id",
+        "n|col|public.investment_returns.occurred_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "investment_valuations",
+        "investment_valuations_owner_investment_time_idx"
+      ],
+      "writes": [
+        "s|idx|public.investment_valuations_owner_investment_time_idx",
+        "n|idx|public.investment_valuations_owner_investment_time_idx",
+        "e|idx|public.investment_valuations_owner_investment_time_idx",
+        "n|rel|public.investment_valuations_owner_investment_time_idx"
+      ],
+      "reads": [
+        "n|tbl|public.investment_valuations",
+        "n|sch|public",
+        "n|col|public.investment_valuations.owner_id",
+        "n|col|public.investment_valuations.investment_id",
+        "n|col|public.investment_valuations.valued_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "investments",
+        "investments_owner_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.investments_owner_id_idx",
+        "n|idx|public.investments_owner_id_idx",
+        "e|idx|public.investments_owner_id_idx",
+        "n|rel|public.investments_owner_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.investments",
+        "n|sch|public",
+        "n|col|public.investments.owner_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "liabilities",
+        "liabilities_owner_status_idx"
+      ],
+      "writes": [
+        "s|idx|public.liabilities_owner_status_idx",
+        "n|idx|public.liabilities_owner_status_idx",
+        "e|idx|public.liabilities_owner_status_idx",
+        "n|rel|public.liabilities_owner_status_idx"
+      ],
+      "reads": [
+        "n|tbl|public.liabilities",
+        "n|sch|public",
+        "n|col|public.liabilities.owner_id",
+        "n|col|public.liabilities.status"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "liability_payments",
+        "liability_payments_owner_liability_paid_idx"
+      ],
+      "writes": [
+        "s|idx|public.liability_payments_owner_liability_paid_idx",
+        "n|idx|public.liability_payments_owner_liability_paid_idx",
+        "e|idx|public.liability_payments_owner_liability_paid_idx",
+        "n|rel|public.liability_payments_owner_liability_paid_idx"
+      ],
+      "reads": [
+        "n|tbl|public.liability_payments",
+        "n|sch|public",
+        "n|col|public.liability_payments.owner_id",
+        "n|col|public.liability_payments.liability_id",
+        "n|col|public.liability_payments.paid_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "notes",
+        "notes_owner_created_idx"
+      ],
+      "writes": [
+        "s|idx|public.notes_owner_created_idx",
+        "n|idx|public.notes_owner_created_idx",
+        "e|idx|public.notes_owner_created_idx",
+        "n|rel|public.notes_owner_created_idx"
+      ],
+      "reads": [
+        "n|tbl|public.notes",
+        "n|sch|public",
+        "n|col|public.notes.owner_id",
+        "n|col|public.notes.created_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "reminder_deliveries",
+        "reminder_deliveries_owner_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.reminder_deliveries_owner_id_idx",
+        "n|idx|public.reminder_deliveries_owner_id_idx",
+        "e|idx|public.reminder_deliveries_owner_id_idx",
+        "n|rel|public.reminder_deliveries_owner_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.reminder_deliveries",
+        "n|sch|public",
+        "n|col|public.reminder_deliveries.owner_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "reminders",
+        "reminders_owner_due_status_idx"
+      ],
+      "writes": [
+        "s|idx|public.reminders_owner_due_status_idx",
+        "n|idx|public.reminders_owner_due_status_idx",
+        "e|idx|public.reminders_owner_due_status_idx",
+        "n|rel|public.reminders_owner_due_status_idx"
+      ],
+      "reads": [
+        "n|tbl|public.reminders",
+        "n|sch|public",
+        "n|col|public.reminders.owner_id",
+        "n|col|public.reminders.due_at",
+        "n|col|public.reminders.status"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "transactions",
+        "transactions_owner_occurred_idx"
+      ],
+      "writes": [
+        "s|idx|public.transactions_owner_occurred_idx",
+        "n|idx|public.transactions_owner_occurred_idx",
+        "e|idx|public.transactions_owner_occurred_idx",
+        "n|rel|public.transactions_owner_occurred_idx"
+      ],
+      "reads": [
+        "n|tbl|public.transactions",
+        "n|sch|public",
+        "n|col|public.transactions.owner_id",
+        "n|col|public.transactions.occurred_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "transactions",
+        "transactions_owner_kind_occurred_idx"
+      ],
+      "writes": [
+        "s|idx|public.transactions_owner_kind_occurred_idx",
+        "n|idx|public.transactions_owner_kind_occurred_idx",
+        "e|idx|public.transactions_owner_kind_occurred_idx",
+        "n|rel|public.transactions_owner_kind_occurred_idx"
+      ],
+      "reads": [
+        "n|tbl|public.transactions",
+        "n|sch|public",
+        "n|col|public.transactions.owner_id",
+        "n|col|public.transactions.kind",
+        "n|col|public.transactions.occurred_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "wallet_ledger_entries",
+        "wallet_ledger_owner_wallet_time_idx"
+      ],
+      "writes": [
+        "s|idx|public.wallet_ledger_owner_wallet_time_idx",
+        "n|idx|public.wallet_ledger_owner_wallet_time_idx",
+        "e|idx|public.wallet_ledger_owner_wallet_time_idx",
+        "n|rel|public.wallet_ledger_owner_wallet_time_idx"
+      ],
+      "reads": [
+        "n|tbl|public.wallet_ledger_entries",
+        "n|sch|public",
+        "n|col|public.wallet_ledger_entries.owner_id",
+        "n|col|public.wallet_ledger_entries.wallet_id",
+        "n|col|public.wallet_ledger_entries.effective_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "wallet_ledger_entries",
+        "wallet_ledger_transaction_wallet_uidx"
+      ],
+      "writes": [
+        "s|idx|public.wallet_ledger_transaction_wallet_uidx",
+        "n|idx|public.wallet_ledger_transaction_wallet_uidx",
+        "e|idx|public.wallet_ledger_transaction_wallet_uidx",
+        "n|rel|public.wallet_ledger_transaction_wallet_uidx"
+      ],
+      "reads": [
+        "n|tbl|public.wallet_ledger_entries",
+        "n|sch|public",
+        "n|col|public.wallet_ledger_entries.transaction_id",
+        "n|col|public.wallet_ledger_entries.wallet_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "wallet_ledger_entries",
+        "wallet_ledger_liability_payment_wallet_uidx"
+      ],
+      "writes": [
+        "s|idx|public.wallet_ledger_liability_payment_wallet_uidx",
+        "n|idx|public.wallet_ledger_liability_payment_wallet_uidx",
+        "e|idx|public.wallet_ledger_liability_payment_wallet_uidx",
+        "n|rel|public.wallet_ledger_liability_payment_wallet_uidx"
+      ],
+      "reads": [
+        "n|tbl|public.wallet_ledger_entries",
+        "n|sch|public",
+        "n|col|public.wallet_ledger_entries.liability_payment_id",
+        "n|col|public.wallet_ledger_entries.wallet_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "wallet_ledger_entries",
+        "wallet_ledger_investment_movement_wallet_uidx"
+      ],
+      "writes": [
+        "s|idx|public.wallet_ledger_investment_movement_wallet_uidx",
+        "n|idx|public.wallet_ledger_investment_movement_wallet_uidx",
+        "e|idx|public.wallet_ledger_investment_movement_wallet_uidx",
+        "n|rel|public.wallet_ledger_investment_movement_wallet_uidx"
+      ],
+      "reads": [
+        "n|tbl|public.wallet_ledger_entries",
+        "n|sch|public",
+        "n|col|public.wallet_ledger_entries.investment_movement_id",
+        "n|col|public.wallet_ledger_entries.wallet_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "wallets",
+        "wallets_owner_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.wallets_owner_id_idx",
+        "n|idx|public.wallets_owner_id_idx",
+        "e|idx|public.wallets_owner_id_idx",
+        "n|rel|public.wallets_owner_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.wallets",
+        "n|sch|public",
+        "n|col|public.wallets.owner_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "attachments"
+      ],
+      "writes": [
+        "s|fk|public.attachments.attachments_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|fk|public.attachments.attachments_owner_id_user_profiles_clerk_user_id_fkey",
+        "e|fk|public.attachments.attachments_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|con|public.attachments.attachments_owner_id_user_profiles_clerk_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.attachments",
+        "n|sch|public",
+        "n|tbl|public.user_profiles",
+        "n|sch|public",
+        "n|col|public.attachments.owner_id",
+        "n|col|public.user_profiles.clerk_user_id",
+        "e|uniqueness|public.user_profiles.clerk_user_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "categories"
+      ],
+      "writes": [
+        "s|fk|public.categories.categories_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|fk|public.categories.categories_owner_id_user_profiles_clerk_user_id_fkey",
+        "e|fk|public.categories.categories_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|con|public.categories.categories_owner_id_user_profiles_clerk_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.categories",
+        "n|sch|public",
+        "n|tbl|public.user_profiles",
+        "n|sch|public",
+        "n|col|public.categories.owner_id",
+        "n|col|public.user_profiles.clerk_user_id",
+        "e|uniqueness|public.user_profiles.clerk_user_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "investment_movements"
+      ],
+      "writes": [
+        "s|fk|public.investment_movements.investment_movements_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|fk|public.investment_movements.investment_movements_owner_id_user_profiles_clerk_user_id_fkey",
+        "e|fk|public.investment_movements.investment_movements_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|con|public.investment_movements.investment_movements_owner_id_user_profiles_clerk_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.investment_movements",
+        "n|sch|public",
+        "n|tbl|public.user_profiles",
+        "n|sch|public",
+        "n|col|public.investment_movements.owner_id",
+        "n|col|public.user_profiles.clerk_user_id",
+        "e|uniqueness|public.user_profiles.clerk_user_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "investment_movements"
+      ],
+      "writes": [
+        "s|fk|public.investment_movements.investment_movements_investment_id_investments_id_fkey",
+        "n|fk|public.investment_movements.investment_movements_investment_id_investments_id_fkey",
+        "e|fk|public.investment_movements.investment_movements_investment_id_investments_id_fkey",
+        "n|con|public.investment_movements.investment_movements_investment_id_investments_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.investment_movements",
+        "n|sch|public",
+        "n|tbl|public.investments",
+        "n|sch|public",
+        "n|col|public.investment_movements.investment_id",
+        "n|col|public.investments.id",
+        "e|uniqueness|public.investments.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "investment_movements"
+      ],
+      "writes": [
+        "s|fk|public.investment_movements.investment_movements_wallet_id_wallets_id_fkey",
+        "n|fk|public.investment_movements.investment_movements_wallet_id_wallets_id_fkey",
+        "e|fk|public.investment_movements.investment_movements_wallet_id_wallets_id_fkey",
+        "n|con|public.investment_movements.investment_movements_wallet_id_wallets_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.investment_movements",
+        "n|sch|public",
+        "n|tbl|public.wallets",
+        "n|sch|public",
+        "n|col|public.investment_movements.wallet_id",
+        "n|col|public.wallets.id",
+        "e|uniqueness|public.wallets.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "investment_returns"
+      ],
+      "writes": [
+        "s|fk|public.investment_returns.investment_returns_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|fk|public.investment_returns.investment_returns_owner_id_user_profiles_clerk_user_id_fkey",
+        "e|fk|public.investment_returns.investment_returns_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|con|public.investment_returns.investment_returns_owner_id_user_profiles_clerk_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.investment_returns",
+        "n|sch|public",
+        "n|tbl|public.user_profiles",
+        "n|sch|public",
+        "n|col|public.investment_returns.owner_id",
+        "n|col|public.user_profiles.clerk_user_id",
+        "e|uniqueness|public.user_profiles.clerk_user_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "investment_returns"
+      ],
+      "writes": [
+        "s|fk|public.investment_returns.investment_returns_investment_id_investments_id_fkey",
+        "n|fk|public.investment_returns.investment_returns_investment_id_investments_id_fkey",
+        "e|fk|public.investment_returns.investment_returns_investment_id_investments_id_fkey",
+        "n|con|public.investment_returns.investment_returns_investment_id_investments_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.investment_returns",
+        "n|sch|public",
+        "n|tbl|public.investments",
+        "n|sch|public",
+        "n|col|public.investment_returns.investment_id",
+        "n|col|public.investments.id",
+        "e|uniqueness|public.investments.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "investment_returns"
+      ],
+      "writes": [
+        "s|fk|public.investment_returns.investment_returns_wallet_id_wallets_id_fkey",
+        "n|fk|public.investment_returns.investment_returns_wallet_id_wallets_id_fkey",
+        "e|fk|public.investment_returns.investment_returns_wallet_id_wallets_id_fkey",
+        "n|con|public.investment_returns.investment_returns_wallet_id_wallets_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.investment_returns",
+        "n|sch|public",
+        "n|tbl|public.wallets",
+        "n|sch|public",
+        "n|col|public.investment_returns.wallet_id",
+        "n|col|public.wallets.id",
+        "e|uniqueness|public.wallets.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "investment_valuations"
+      ],
+      "writes": [
+        "s|fk|public.investment_valuations.investment_valuations_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|fk|public.investment_valuations.investment_valuations_owner_id_user_profiles_clerk_user_id_fkey",
+        "e|fk|public.investment_valuations.investment_valuations_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|con|public.investment_valuations.investment_valuations_owner_id_user_profiles_clerk_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.investment_valuations",
+        "n|sch|public",
+        "n|tbl|public.user_profiles",
+        "n|sch|public",
+        "n|col|public.investment_valuations.owner_id",
+        "n|col|public.user_profiles.clerk_user_id",
+        "e|uniqueness|public.user_profiles.clerk_user_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "investment_valuations"
+      ],
+      "writes": [
+        "s|fk|public.investment_valuations.investment_valuations_investment_id_investments_id_fkey",
+        "n|fk|public.investment_valuations.investment_valuations_investment_id_investments_id_fkey",
+        "e|fk|public.investment_valuations.investment_valuations_investment_id_investments_id_fkey",
+        "n|con|public.investment_valuations.investment_valuations_investment_id_investments_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.investment_valuations",
+        "n|sch|public",
+        "n|tbl|public.investments",
+        "n|sch|public",
+        "n|col|public.investment_valuations.investment_id",
+        "n|col|public.investments.id",
+        "e|uniqueness|public.investments.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "investments"
+      ],
+      "writes": [
+        "s|fk|public.investments.investments_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|fk|public.investments.investments_owner_id_user_profiles_clerk_user_id_fkey",
+        "e|fk|public.investments.investments_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|con|public.investments.investments_owner_id_user_profiles_clerk_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.investments",
+        "n|sch|public",
+        "n|tbl|public.user_profiles",
+        "n|sch|public",
+        "n|col|public.investments.owner_id",
+        "n|col|public.user_profiles.clerk_user_id",
+        "e|uniqueness|public.user_profiles.clerk_user_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "liabilities"
+      ],
+      "writes": [
+        "s|fk|public.liabilities.liabilities_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|fk|public.liabilities.liabilities_owner_id_user_profiles_clerk_user_id_fkey",
+        "e|fk|public.liabilities.liabilities_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|con|public.liabilities.liabilities_owner_id_user_profiles_clerk_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.liabilities",
+        "n|sch|public",
+        "n|tbl|public.user_profiles",
+        "n|sch|public",
+        "n|col|public.liabilities.owner_id",
+        "n|col|public.user_profiles.clerk_user_id",
+        "e|uniqueness|public.user_profiles.clerk_user_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "liability_payments"
+      ],
+      "writes": [
+        "s|fk|public.liability_payments.liability_payments_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|fk|public.liability_payments.liability_payments_owner_id_user_profiles_clerk_user_id_fkey",
+        "e|fk|public.liability_payments.liability_payments_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|con|public.liability_payments.liability_payments_owner_id_user_profiles_clerk_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.liability_payments",
+        "n|sch|public",
+        "n|tbl|public.user_profiles",
+        "n|sch|public",
+        "n|col|public.liability_payments.owner_id",
+        "n|col|public.user_profiles.clerk_user_id",
+        "e|uniqueness|public.user_profiles.clerk_user_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "liability_payments"
+      ],
+      "writes": [
+        "s|fk|public.liability_payments.liability_payments_liability_id_liabilities_id_fkey",
+        "n|fk|public.liability_payments.liability_payments_liability_id_liabilities_id_fkey",
+        "e|fk|public.liability_payments.liability_payments_liability_id_liabilities_id_fkey",
+        "n|con|public.liability_payments.liability_payments_liability_id_liabilities_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.liability_payments",
+        "n|sch|public",
+        "n|tbl|public.liabilities",
+        "n|sch|public",
+        "n|col|public.liability_payments.liability_id",
+        "n|col|public.liabilities.id",
+        "e|uniqueness|public.liabilities.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "liability_payments"
+      ],
+      "writes": [
+        "s|fk|public.liability_payments.liability_payments_wallet_id_wallets_id_fkey",
+        "n|fk|public.liability_payments.liability_payments_wallet_id_wallets_id_fkey",
+        "e|fk|public.liability_payments.liability_payments_wallet_id_wallets_id_fkey",
+        "n|con|public.liability_payments.liability_payments_wallet_id_wallets_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.liability_payments",
+        "n|sch|public",
+        "n|tbl|public.wallets",
+        "n|sch|public",
+        "n|col|public.liability_payments.wallet_id",
+        "n|col|public.wallets.id",
+        "e|uniqueness|public.wallets.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "notes"
+      ],
+      "writes": [
+        "s|fk|public.notes.notes_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|fk|public.notes.notes_owner_id_user_profiles_clerk_user_id_fkey",
+        "e|fk|public.notes.notes_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|con|public.notes.notes_owner_id_user_profiles_clerk_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.notes",
+        "n|sch|public",
+        "n|tbl|public.user_profiles",
+        "n|sch|public",
+        "n|col|public.notes.owner_id",
+        "n|col|public.user_profiles.clerk_user_id",
+        "e|uniqueness|public.user_profiles.clerk_user_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "reminder_deliveries"
+      ],
+      "writes": [
+        "s|fk|public.reminder_deliveries.reminder_deliveries_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|fk|public.reminder_deliveries.reminder_deliveries_owner_id_user_profiles_clerk_user_id_fkey",
+        "e|fk|public.reminder_deliveries.reminder_deliveries_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|con|public.reminder_deliveries.reminder_deliveries_owner_id_user_profiles_clerk_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.reminder_deliveries",
+        "n|sch|public",
+        "n|tbl|public.user_profiles",
+        "n|sch|public",
+        "n|col|public.reminder_deliveries.owner_id",
+        "n|col|public.user_profiles.clerk_user_id",
+        "e|uniqueness|public.user_profiles.clerk_user_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "reminder_deliveries"
+      ],
+      "writes": [
+        "s|fk|public.reminder_deliveries.reminder_deliveries_reminder_id_reminders_id_fkey",
+        "n|fk|public.reminder_deliveries.reminder_deliveries_reminder_id_reminders_id_fkey",
+        "e|fk|public.reminder_deliveries.reminder_deliveries_reminder_id_reminders_id_fkey",
+        "n|con|public.reminder_deliveries.reminder_deliveries_reminder_id_reminders_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.reminder_deliveries",
+        "n|sch|public",
+        "n|tbl|public.reminders",
+        "n|sch|public",
+        "n|col|public.reminder_deliveries.reminder_id",
+        "n|col|public.reminders.id",
+        "e|uniqueness|public.reminders.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "reminders"
+      ],
+      "writes": [
+        "s|fk|public.reminders.reminders_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|fk|public.reminders.reminders_owner_id_user_profiles_clerk_user_id_fkey",
+        "e|fk|public.reminders.reminders_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|con|public.reminders.reminders_owner_id_user_profiles_clerk_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.reminders",
+        "n|sch|public",
+        "n|tbl|public.user_profiles",
+        "n|sch|public",
+        "n|col|public.reminders.owner_id",
+        "n|col|public.user_profiles.clerk_user_id",
+        "e|uniqueness|public.user_profiles.clerk_user_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "transactions"
+      ],
+      "writes": [
+        "s|fk|public.transactions.transactions_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|fk|public.transactions.transactions_owner_id_user_profiles_clerk_user_id_fkey",
+        "e|fk|public.transactions.transactions_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|con|public.transactions.transactions_owner_id_user_profiles_clerk_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.transactions",
+        "n|sch|public",
+        "n|tbl|public.user_profiles",
+        "n|sch|public",
+        "n|col|public.transactions.owner_id",
+        "n|col|public.user_profiles.clerk_user_id",
+        "e|uniqueness|public.user_profiles.clerk_user_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "transactions"
+      ],
+      "writes": [
+        "s|fk|public.transactions.transactions_category_id_categories_id_fkey",
+        "n|fk|public.transactions.transactions_category_id_categories_id_fkey",
+        "e|fk|public.transactions.transactions_category_id_categories_id_fkey",
+        "n|con|public.transactions.transactions_category_id_categories_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.transactions",
+        "n|sch|public",
+        "n|tbl|public.categories",
+        "n|sch|public",
+        "n|col|public.transactions.category_id",
+        "n|col|public.categories.id",
+        "e|uniqueness|public.categories.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "transactions"
+      ],
+      "writes": [
+        "s|fk|public.transactions.transactions_wallet_id_wallets_id_fkey",
+        "n|fk|public.transactions.transactions_wallet_id_wallets_id_fkey",
+        "e|fk|public.transactions.transactions_wallet_id_wallets_id_fkey",
+        "n|con|public.transactions.transactions_wallet_id_wallets_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.transactions",
+        "n|sch|public",
+        "n|tbl|public.wallets",
+        "n|sch|public",
+        "n|col|public.transactions.wallet_id",
+        "n|col|public.wallets.id",
+        "e|uniqueness|public.wallets.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "transactions"
+      ],
+      "writes": [
+        "s|fk|public.transactions.transactions_source_wallet_id_wallets_id_fkey",
+        "n|fk|public.transactions.transactions_source_wallet_id_wallets_id_fkey",
+        "e|fk|public.transactions.transactions_source_wallet_id_wallets_id_fkey",
+        "n|con|public.transactions.transactions_source_wallet_id_wallets_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.transactions",
+        "n|sch|public",
+        "n|tbl|public.wallets",
+        "n|sch|public",
+        "n|col|public.transactions.source_wallet_id",
+        "n|col|public.wallets.id",
+        "e|uniqueness|public.wallets.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "transactions"
+      ],
+      "writes": [
+        "s|fk|public.transactions.transactions_destination_wallet_id_wallets_id_fkey",
+        "n|fk|public.transactions.transactions_destination_wallet_id_wallets_id_fkey",
+        "e|fk|public.transactions.transactions_destination_wallet_id_wallets_id_fkey",
+        "n|con|public.transactions.transactions_destination_wallet_id_wallets_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.transactions",
+        "n|sch|public",
+        "n|tbl|public.wallets",
+        "n|sch|public",
+        "n|col|public.transactions.destination_wallet_id",
+        "n|col|public.wallets.id",
+        "e|uniqueness|public.wallets.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "user_security"
+      ],
+      "writes": [
+        "s|fk|public.user_security.user_security_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|fk|public.user_security.user_security_owner_id_user_profiles_clerk_user_id_fkey",
+        "e|fk|public.user_security.user_security_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|con|public.user_security.user_security_owner_id_user_profiles_clerk_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.user_security",
+        "n|sch|public",
+        "n|tbl|public.user_profiles",
+        "n|sch|public",
+        "n|col|public.user_security.owner_id",
+        "n|col|public.user_profiles.clerk_user_id",
+        "e|uniqueness|public.user_profiles.clerk_user_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "wallet_ledger_entries"
+      ],
+      "writes": [
+        "s|fk|public.wallet_ledger_entries.wallet_ledger_entries_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|fk|public.wallet_ledger_entries.wallet_ledger_entries_owner_id_user_profiles_clerk_user_id_fkey",
+        "e|fk|public.wallet_ledger_entries.wallet_ledger_entries_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|con|public.wallet_ledger_entries.wallet_ledger_entries_owner_id_user_profiles_clerk_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.wallet_ledger_entries",
+        "n|sch|public",
+        "n|tbl|public.user_profiles",
+        "n|sch|public",
+        "n|col|public.wallet_ledger_entries.owner_id",
+        "n|col|public.user_profiles.clerk_user_id",
+        "e|uniqueness|public.user_profiles.clerk_user_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "wallet_ledger_entries"
+      ],
+      "writes": [
+        "s|fk|public.wallet_ledger_entries.wallet_ledger_entries_wallet_id_wallets_id_fkey",
+        "n|fk|public.wallet_ledger_entries.wallet_ledger_entries_wallet_id_wallets_id_fkey",
+        "e|fk|public.wallet_ledger_entries.wallet_ledger_entries_wallet_id_wallets_id_fkey",
+        "n|con|public.wallet_ledger_entries.wallet_ledger_entries_wallet_id_wallets_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.wallet_ledger_entries",
+        "n|sch|public",
+        "n|tbl|public.wallets",
+        "n|sch|public",
+        "n|col|public.wallet_ledger_entries.wallet_id",
+        "n|col|public.wallets.id",
+        "e|uniqueness|public.wallets.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "wallet_ledger_entries"
+      ],
+      "writes": [
+        "s|fk|public.wallet_ledger_entries.wallet_ledger_entries_transaction_id_transactions_id_fkey",
+        "n|fk|public.wallet_ledger_entries.wallet_ledger_entries_transaction_id_transactions_id_fkey",
+        "e|fk|public.wallet_ledger_entries.wallet_ledger_entries_transaction_id_transactions_id_fkey",
+        "n|con|public.wallet_ledger_entries.wallet_ledger_entries_transaction_id_transactions_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.wallet_ledger_entries",
+        "n|sch|public",
+        "n|tbl|public.transactions",
+        "n|sch|public",
+        "n|col|public.wallet_ledger_entries.transaction_id",
+        "n|col|public.transactions.id",
+        "e|uniqueness|public.transactions.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "wallet_ledger_entries"
+      ],
+      "writes": [
+        "s|fk|public.wallet_ledger_entries.wallet_ledger_entries_IHArrdyqC2EP_fkey",
+        "n|fk|public.wallet_ledger_entries.wallet_ledger_entries_IHArrdyqC2EP_fkey",
+        "e|fk|public.wallet_ledger_entries.wallet_ledger_entries_IHArrdyqC2EP_fkey",
+        "n|con|public.wallet_ledger_entries.wallet_ledger_entries_IHArrdyqC2EP_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.wallet_ledger_entries",
+        "n|sch|public",
+        "n|tbl|public.liability_payments",
+        "n|sch|public",
+        "n|col|public.wallet_ledger_entries.liability_payment_id",
+        "n|col|public.liability_payments.id",
+        "e|uniqueness|public.liability_payments.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "wallet_ledger_entries"
+      ],
+      "writes": [
+        "s|fk|public.wallet_ledger_entries.wallet_ledger_entries_NJNE0XWZgVIF_fkey",
+        "n|fk|public.wallet_ledger_entries.wallet_ledger_entries_NJNE0XWZgVIF_fkey",
+        "e|fk|public.wallet_ledger_entries.wallet_ledger_entries_NJNE0XWZgVIF_fkey",
+        "n|con|public.wallet_ledger_entries.wallet_ledger_entries_NJNE0XWZgVIF_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.wallet_ledger_entries",
+        "n|sch|public",
+        "n|tbl|public.investment_movements",
+        "n|sch|public",
+        "n|col|public.wallet_ledger_entries.investment_movement_id",
+        "n|col|public.investment_movements.id",
+        "e|uniqueness|public.investment_movements.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "wallets"
+      ],
+      "writes": [
+        "s|fk|public.wallets.wallets_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|fk|public.wallets.wallets_owner_id_user_profiles_clerk_user_id_fkey",
+        "e|fk|public.wallets.wallets_owner_id_user_profiles_clerk_user_id_fkey",
+        "n|con|public.wallets.wallets_owner_id_user_profiles_clerk_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.wallets",
+        "n|sch|public",
+        "n|tbl|public.user_profiles",
+        "n|sch|public",
+        "n|col|public.wallets.owner_id",
+        "n|col|public.user_profiles.clerk_user_id",
+        "e|uniqueness|public.user_profiles.clerk_user_id"
+      ]
+    }
+  ],
+  "ddl": [
+    {
+      "schema": "public",
+      "name": "attachments",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "categories",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "investment_movements",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "investment_returns",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "investment_valuations",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "investments",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "liabilities",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "liability_payments",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "notes",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "reminder_deliveries",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "reminders",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "transactions",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "user_profiles",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "user_security",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "wallet_ledger_entries",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "wallets",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "category_kind",
+      "values": [
+        "income",
+        "expense"
+      ],
+      "entityType": "enums"
+    },
+    {
+      "schema": "public",
+      "name": "investment_asset_type",
+      "values": [
+        "savings",
+        "fixed_deposit",
+        "stock",
+        "fund",
+        "crypto",
+        "property",
+        "other"
+      ],
+      "entityType": "enums"
+    },
+    {
+      "schema": "public",
+      "name": "investment_movement_kind",
+      "values": [
+        "contribution",
+        "withdrawal",
+        "fee"
+      ],
+      "entityType": "enums"
+    },
+    {
+      "schema": "public",
+      "name": "investment_return_kind",
+      "values": [
+        "dividend",
+        "interest",
+        "realized_gain",
+        "realized_loss",
+        "other"
+      ],
+      "entityType": "enums"
+    },
+    {
+      "schema": "public",
+      "name": "ledger_direction",
+      "values": [
+        "credit",
+        "debit"
+      ],
+      "entityType": "enums"
+    },
+    {
+      "schema": "public",
+      "name": "liability_kind",
+      "values": [
+        "loan",
+        "credit_card",
+        "personal_due",
+        "other"
+      ],
+      "entityType": "enums"
+    },
+    {
+      "schema": "public",
+      "name": "liability_status",
+      "values": [
+        "active",
+        "paid_off",
+        "archived"
+      ],
+      "entityType": "enums"
+    },
+    {
+      "schema": "public",
+      "name": "reminder_delivery_channel",
+      "values": [
+        "email"
+      ],
+      "entityType": "enums"
+    },
+    {
+      "schema": "public",
+      "name": "reminder_delivery_status",
+      "values": [
+        "pending",
+        "sent",
+        "failed"
+      ],
+      "entityType": "enums"
+    },
+    {
+      "schema": "public",
+      "name": "reminder_status",
+      "values": [
+        "upcoming",
+        "paid",
+        "dismissed",
+        "cancelled"
+      ],
+      "entityType": "enums"
+    },
+    {
+      "schema": "public",
+      "name": "transaction_kind",
+      "values": [
+        "income",
+        "expense",
+        "transfer"
+      ],
+      "entityType": "enums"
+    },
+    {
+      "schema": "public",
+      "name": "transaction_status",
+      "values": [
+        "posted",
+        "voided"
+      ],
+      "entityType": "enums"
+    },
+    {
+      "schema": "public",
+      "name": "wallet_kind",
+      "values": [
+        "cash",
+        "mobile_wallet",
+        "bank",
+        "debit_card",
+        "credit_card",
+        "savings",
+        "other"
+      ],
+      "entityType": "enums"
+    },
+    {
+      "schema": "public",
+      "table": "attachments",
+      "name": "id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "gen_random_uuid()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "attachments",
+      "name": "owner_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "attachments",
+      "name": "object_key",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "attachments",
+      "name": "original_filename",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "attachments",
+      "name": "mime_type",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "attachments",
+      "name": "size_bytes",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "attachments",
+      "name": "related_type",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "attachments",
+      "name": "related_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "attachments",
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "categories",
+      "name": "id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "gen_random_uuid()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "categories",
+      "name": "owner_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "categories",
+      "name": "name",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "categories",
+      "name": "kind",
+      "type": "category_kind",
+      "typeSchema": "public",
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "categories",
+      "name": "icon_key",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "categories",
+      "name": "color_key",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "categories",
+      "name": "is_default",
+      "type": "boolean",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "false",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "categories",
+      "name": "is_archived",
+      "type": "boolean",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "false",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "categories",
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "categories",
+      "name": "updated_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_movements",
+      "name": "id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "gen_random_uuid()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_movements",
+      "name": "owner_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_movements",
+      "name": "investment_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_movements",
+      "name": "wallet_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_movements",
+      "name": "kind",
+      "type": "investment_movement_kind",
+      "typeSchema": "public",
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_movements",
+      "name": "amount_minor",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_movements",
+      "name": "occurred_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_movements",
+      "name": "note",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_returns",
+      "name": "id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "gen_random_uuid()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_returns",
+      "name": "owner_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_returns",
+      "name": "investment_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_returns",
+      "name": "wallet_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_returns",
+      "name": "kind",
+      "type": "investment_return_kind",
+      "typeSchema": "public",
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_returns",
+      "name": "amount_minor",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_returns",
+      "name": "occurred_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_returns",
+      "name": "note",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_valuations",
+      "name": "id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "gen_random_uuid()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_valuations",
+      "name": "owner_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_valuations",
+      "name": "investment_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_valuations",
+      "name": "value_minor",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_valuations",
+      "name": "valued_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investment_valuations",
+      "name": "note",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investments",
+      "name": "id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "gen_random_uuid()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investments",
+      "name": "owner_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investments",
+      "name": "name",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investments",
+      "name": "asset_type",
+      "type": "investment_asset_type",
+      "typeSchema": "public",
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investments",
+      "name": "currency",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'BDT'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investments",
+      "name": "opened_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investments",
+      "name": "status",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'active'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investments",
+      "name": "note",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investments",
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "investments",
+      "name": "updated_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "gen_random_uuid()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "owner_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "name",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "lender_name",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "kind",
+      "type": "liability_kind",
+      "typeSchema": "public",
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "original_amount_minor",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "outstanding_amount_minor",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "currency",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'BDT'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "opened_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "due_day",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "next_due_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "minimum_due_minor",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "status",
+      "type": "liability_status",
+      "typeSchema": "public",
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'active'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "note",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "updated_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liability_payments",
+      "name": "id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "gen_random_uuid()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liability_payments",
+      "name": "owner_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liability_payments",
+      "name": "liability_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liability_payments",
+      "name": "wallet_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liability_payments",
+      "name": "amount_minor",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liability_payments",
+      "name": "paid_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liability_payments",
+      "name": "note",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liability_payments",
+      "name": "idempotency_key",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "liability_payments",
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "notes",
+      "name": "id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "gen_random_uuid()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "notes",
+      "name": "owner_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "notes",
+      "name": "title",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "notes",
+      "name": "body",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "notes",
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "notes",
+      "name": "updated_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "notes",
+      "name": "deleted_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminder_deliveries",
+      "name": "id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "gen_random_uuid()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminder_deliveries",
+      "name": "owner_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminder_deliveries",
+      "name": "reminder_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminder_deliveries",
+      "name": "occurrence_key",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminder_deliveries",
+      "name": "channel",
+      "type": "reminder_delivery_channel",
+      "typeSchema": "public",
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminder_deliveries",
+      "name": "status",
+      "type": "reminder_delivery_status",
+      "typeSchema": "public",
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'pending'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminder_deliveries",
+      "name": "provider_message_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminder_deliveries",
+      "name": "sent_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminder_deliveries",
+      "name": "error_code",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminder_deliveries",
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "gen_random_uuid()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "owner_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "title",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "due_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "amount_minor",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "currency",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "related_type",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "related_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "email_enabled",
+      "type": "boolean",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "false",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "status",
+      "type": "reminder_status",
+      "typeSchema": "public",
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'upcoming'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "recurrence_rule",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "updated_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "gen_random_uuid()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "owner_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "kind",
+      "type": "transaction_kind",
+      "typeSchema": "public",
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "amount_minor",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "currency",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'BDT'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "occurred_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "category_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "wallet_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "source_wallet_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "destination_wallet_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "description",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "note",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "status",
+      "type": "transaction_status",
+      "typeSchema": "public",
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'posted'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "updated_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "deleted_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_profiles",
+      "name": "id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "gen_random_uuid()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_profiles",
+      "name": "clerk_user_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_profiles",
+      "name": "display_name",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_profiles",
+      "name": "email",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_profiles",
+      "name": "base_currency",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'BDT'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_profiles",
+      "name": "timezone",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'Asia/Dhaka'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_profiles",
+      "name": "date_format",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'DD/MM/YYYY'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_profiles",
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_profiles",
+      "name": "updated_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_security",
+      "name": "owner_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_security",
+      "name": "pin_hash",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_security",
+      "name": "pin_salt",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_security",
+      "name": "pin_hash_algorithm",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_security",
+      "name": "pin_set_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_security",
+      "name": "failed_pin_attempts",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "0",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_security",
+      "name": "locked_until",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_security",
+      "name": "last_unlocked_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "user_security",
+      "name": "updated_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "gen_random_uuid()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "owner_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "wallet_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "transaction_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "liability_payment_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "investment_movement_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "direction",
+      "type": "ledger_direction",
+      "typeSchema": "public",
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "amount_minor",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "currency",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'BDT'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "effective_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallets",
+      "name": "id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "gen_random_uuid()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallets",
+      "name": "owner_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallets",
+      "name": "name",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallets",
+      "name": "kind",
+      "type": "wallet_kind",
+      "typeSchema": "public",
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallets",
+      "name": "provider_label",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallets",
+      "name": "currency",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'BDT'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallets",
+      "name": "opening_balance_minor",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "0",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallets",
+      "name": "is_archived",
+      "type": "boolean",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "false",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallets",
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "wallets",
+      "name": "updated_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "attachments",
+      "name": "attachments_owner_id_idx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "owner_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "categories",
+      "name": "categories_owner_id_idx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "owner_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "categories",
+      "name": "categories_owner_name_kind_uidx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "owner_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "name",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "kind",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": true,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "investment_movements",
+      "name": "investment_movements_owner_investment_time_idx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "owner_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "investment_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "occurred_at",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "investment_returns",
+      "name": "investment_returns_owner_investment_time_idx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "owner_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "investment_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "occurred_at",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "investment_valuations",
+      "name": "investment_valuations_owner_investment_time_idx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "owner_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "investment_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "valued_at",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "investments",
+      "name": "investments_owner_id_idx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "owner_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "liabilities_owner_status_idx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "owner_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "status",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "liability_payments",
+      "name": "liability_payments_owner_liability_paid_idx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "owner_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "liability_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "paid_at",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "notes",
+      "name": "notes_owner_created_idx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "owner_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "created_at",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "reminder_deliveries",
+      "name": "reminder_deliveries_owner_id_idx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "owner_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "reminders_owner_due_status_idx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "owner_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "due_at",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "status",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "transactions_owner_occurred_idx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "owner_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "occurred_at",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "transactions_owner_kind_occurred_idx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "owner_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "kind",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "occurred_at",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "wallet_ledger_owner_wallet_time_idx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "owner_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "wallet_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "effective_at",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "wallet_ledger_transaction_wallet_uidx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "transaction_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "wallet_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": true,
+      "where": "\"transaction_id\" IS NOT NULL",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "wallet_ledger_liability_payment_wallet_uidx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "liability_payment_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "wallet_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": true,
+      "where": "\"liability_payment_id\" IS NOT NULL",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "wallet_ledger_investment_movement_wallet_uidx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "investment_movement_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "wallet_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": true,
+      "where": "\"investment_movement_id\" IS NOT NULL",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "wallets",
+      "name": "wallets_owner_id_idx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "owner_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "attachments",
+      "name": "attachments_owner_id_user_profiles_clerk_user_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "owner_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "user_profiles",
+      "columnsTo": [
+        "clerk_user_id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "categories",
+      "name": "categories_owner_id_user_profiles_clerk_user_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "owner_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "user_profiles",
+      "columnsTo": [
+        "clerk_user_id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "investment_movements",
+      "name": "investment_movements_owner_id_user_profiles_clerk_user_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "owner_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "user_profiles",
+      "columnsTo": [
+        "clerk_user_id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "investment_movements",
+      "name": "investment_movements_investment_id_investments_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "investment_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "investments",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "investment_movements",
+      "name": "investment_movements_wallet_id_wallets_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "wallet_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "wallets",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "investment_returns",
+      "name": "investment_returns_owner_id_user_profiles_clerk_user_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "owner_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "user_profiles",
+      "columnsTo": [
+        "clerk_user_id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "investment_returns",
+      "name": "investment_returns_investment_id_investments_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "investment_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "investments",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "investment_returns",
+      "name": "investment_returns_wallet_id_wallets_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "wallet_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "wallets",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "investment_valuations",
+      "name": "investment_valuations_owner_id_user_profiles_clerk_user_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "owner_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "user_profiles",
+      "columnsTo": [
+        "clerk_user_id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "investment_valuations",
+      "name": "investment_valuations_investment_id_investments_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "investment_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "investments",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "investments",
+      "name": "investments_owner_id_user_profiles_clerk_user_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "owner_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "user_profiles",
+      "columnsTo": [
+        "clerk_user_id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "liabilities_owner_id_user_profiles_clerk_user_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "owner_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "user_profiles",
+      "columnsTo": [
+        "clerk_user_id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "liability_payments",
+      "name": "liability_payments_owner_id_user_profiles_clerk_user_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "owner_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "user_profiles",
+      "columnsTo": [
+        "clerk_user_id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "liability_payments",
+      "name": "liability_payments_liability_id_liabilities_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "liability_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "liabilities",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "liability_payments",
+      "name": "liability_payments_wallet_id_wallets_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "wallet_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "wallets",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "notes",
+      "name": "notes_owner_id_user_profiles_clerk_user_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "owner_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "user_profiles",
+      "columnsTo": [
+        "clerk_user_id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "reminder_deliveries",
+      "name": "reminder_deliveries_owner_id_user_profiles_clerk_user_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "owner_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "user_profiles",
+      "columnsTo": [
+        "clerk_user_id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "reminder_deliveries",
+      "name": "reminder_deliveries_reminder_id_reminders_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "reminder_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "reminders",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "reminders_owner_id_user_profiles_clerk_user_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "owner_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "user_profiles",
+      "columnsTo": [
+        "clerk_user_id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "transactions_owner_id_user_profiles_clerk_user_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "owner_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "user_profiles",
+      "columnsTo": [
+        "clerk_user_id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "transactions_category_id_categories_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "category_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "categories",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "transactions_wallet_id_wallets_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "wallet_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "wallets",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "transactions_source_wallet_id_wallets_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "source_wallet_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "wallets",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "transactions_destination_wallet_id_wallets_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "destination_wallet_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "wallets",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "user_security",
+      "name": "user_security_owner_id_user_profiles_clerk_user_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "owner_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "user_profiles",
+      "columnsTo": [
+        "clerk_user_id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "wallet_ledger_entries_owner_id_user_profiles_clerk_user_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "owner_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "user_profiles",
+      "columnsTo": [
+        "clerk_user_id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "wallet_ledger_entries_wallet_id_wallets_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "wallet_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "wallets",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "wallet_ledger_entries_transaction_id_transactions_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "transaction_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "transactions",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "wallet_ledger_entries_IHArrdyqC2EP_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "liability_payment_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "liability_payments",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "wallet_ledger_entries_NJNE0XWZgVIF_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "investment_movement_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "investment_movements",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "wallets",
+      "name": "wallets_owner_id_user_profiles_clerk_user_id_fkey",
+      "nameExplicit": false,
+      "columns": [
+        "owner_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "user_profiles",
+      "columnsTo": [
+        "clerk_user_id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "RESTRICT",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "attachments",
+      "name": "attachments_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "categories",
+      "name": "categories_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "investment_movements",
+      "name": "investment_movements_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "investment_returns",
+      "name": "investment_returns_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "investment_valuations",
+      "name": "investment_valuations_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "investments",
+      "name": "investments_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "liabilities_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "liability_payments",
+      "name": "liability_payments_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "notes",
+      "name": "notes_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "reminder_deliveries",
+      "name": "reminder_deliveries_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "reminders_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "transactions_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "user_profiles",
+      "name": "user_profiles_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "user_security",
+      "name": "user_security_pkey",
+      "columns": [
+        "owner_id"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "wallet_ledger_entries_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "wallets",
+      "name": "wallets_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "attachments",
+      "name": "attachments_object_key_uidx",
+      "nameExplicit": true,
+      "columns": [
+        "object_key"
+      ],
+      "nullsNotDistinct": false,
+      "entityType": "uniques"
+    },
+    {
+      "schema": "public",
+      "table": "liability_payments",
+      "name": "liability_payments_owner_idempotency_uidx",
+      "nameExplicit": true,
+      "columns": [
+        "owner_id",
+        "idempotency_key"
+      ],
+      "nullsNotDistinct": false,
+      "entityType": "uniques"
+    },
+    {
+      "schema": "public",
+      "table": "reminder_deliveries",
+      "name": "reminder_deliveries_occurrence_channel_uidx",
+      "nameExplicit": true,
+      "columns": [
+        "reminder_id",
+        "occurrence_key",
+        "channel"
+      ],
+      "nullsNotDistinct": false,
+      "entityType": "uniques"
+    },
+    {
+      "schema": "public",
+      "table": "user_profiles",
+      "name": "user_profiles_clerk_user_id_key",
+      "nameExplicit": false,
+      "columns": [
+        "clerk_user_id"
+      ],
+      "nullsNotDistinct": false,
+      "entityType": "uniques"
+    },
+    {
+      "schema": "public",
+      "table": "attachments",
+      "name": "attachments_size_nonnegative",
+      "value": "\"size_bytes\" >= 0",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "investment_movements",
+      "name": "investment_movements_amount_positive",
+      "value": "\"amount_minor\" > 0",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "investment_returns",
+      "name": "investment_returns_amount_nonzero",
+      "value": "\"amount_minor\" <> 0",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "investment_valuations",
+      "name": "investment_valuations_value_nonnegative",
+      "value": "\"value_minor\" >= 0",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "investments",
+      "name": "investments_currency_format",
+      "value": "\"currency\" ~ '^[A-Z]{3}$'",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "liabilities_amounts_nonnegative",
+      "value": "\"original_amount_minor\" >= 0 AND \"outstanding_amount_minor\" >= 0",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "liabilities_due_day_range",
+      "value": "\"due_day\" IS NULL OR \"due_day\" BETWEEN 1 AND 31",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "liabilities",
+      "name": "liabilities_currency_format",
+      "value": "\"currency\" ~ '^[A-Z]{3}$'",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "liability_payments",
+      "name": "liability_payments_amount_positive",
+      "value": "\"amount_minor\" > 0",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "reminders_amount_nonnegative",
+      "value": "\"amount_minor\" IS NULL OR \"amount_minor\" >= 0",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "reminders",
+      "name": "reminders_currency_format",
+      "value": "\"currency\" IS NULL OR \"currency\" ~ '^[A-Z]{3}$'",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "transactions_amount_positive",
+      "value": "\"amount_minor\" > 0",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "transactions_currency_format",
+      "value": "\"currency\" ~ '^[A-Z]{3}$'",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "transactions",
+      "name": "transactions_wallet_shape",
+      "value": "(\"kind\" = 'transfer' AND \"wallet_id\" IS NULL AND \"source_wallet_id\" IS NOT NULL AND \"destination_wallet_id\" IS NOT NULL AND \"source_wallet_id\" <> \"destination_wallet_id\" AND \"category_id\" IS NULL) OR (\"kind\" <> 'transfer' AND \"wallet_id\" IS NOT NULL AND \"source_wallet_id\" IS NULL AND \"destination_wallet_id\" IS NULL AND \"category_id\" IS NOT NULL)",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "user_profiles",
+      "name": "user_profiles_currency_format",
+      "value": "\"base_currency\" ~ '^[A-Z]{3}$'",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "user_security",
+      "name": "user_security_failed_attempts_nonnegative",
+      "value": "\"failed_pin_attempts\" >= 0",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "wallet_ledger_amount_positive",
+      "value": "\"amount_minor\" > 0",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "wallet_ledger_currency_format",
+      "value": "\"currency\" ~ '^[A-Z]{3}$'",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "wallet_ledger_entries",
+      "name": "wallet_ledger_one_source",
+      "value": "num_nonnulls(\"transaction_id\", \"liability_payment_id\", \"investment_movement_id\") = 1",
+      "entityType": "checks"
+    },
+    {
+      "schema": "public",
+      "table": "wallets",
+      "name": "wallets_currency_format",
+      "value": "\"currency\" ~ '^[A-Z]{3}$'",
+      "entityType": "checks"
+    }
+  ]
+}
